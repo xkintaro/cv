@@ -9,7 +9,7 @@
   <br />
 
 <div align="center">
-  <img src="public/mascot.png" width="120" height="120" />
+  <img src="readme-assets/readme-logo.png" width="120" height="120" />
   <br />
   <br />
 
@@ -51,7 +51,11 @@ Bu projeyi CV'mi klasik bir CV'den daha düzenli ve okunabilir bir şekilde sunm
 
 ## <a id="tech"></a> 🛠️ Teknolojiler
 
-`React` · `Vite` · `Kintaro UI` · `CSS`
+- `React`: kullanıcı arayüzü
+- `Vite`: geliştirme sunucusu ve derleme
+- `Kintaro UI`: arayüz bileşenleri
+- `CSS`: özel stil
+- `gh-pages`: GitHub Pages'e yayınlama
 
 ## <a id="setup"></a> 🚀 Kurulum
 
@@ -93,5 +97,5 @@ Bu proje MIT Lisansı altında lisanslanmıştır. Detaylar için [LICENSE](LICE
 #
 
 <p align="center">
-  <sub>❤️ Developed by "Mustafa TAŞAL" (kintaro)</sub>
+  <sub>❤️ Mustafa TAŞAL (kintaro)</sub>
 </p>

@@ -9,7 +9,7 @@
   <br />
 
 <div align="center">
-  <img src="public/mascot.png" width="120" height="120" />
+  <img src="readme-assets/readme-logo.png" width="120" height="120" />
   <br />
   <br />
 
@@ -51,7 +51,11 @@ I prepared this project to present my CV in a more organized and readable way th
 
 ## <a id="tech"></a> 🛠️ Tech
 
-`React` · `Vite` · `Kintaro UI` · `CSS`
+- `React`: user interface
+- `Vite`: development server and build
+- `Kintaro UI`: interface components
+- `CSS`: custom styling
+- `gh-pages`: deploying to GitHub Pages
 
 ## <a id="setup"></a> 🚀 Setup
 
@@ -93,5 +97,5 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 #
 
 <p align="center">
-  <sub>❤️ Developed by "Mustafa TAŞAL" (kintaro)</sub>
+  <sub>❤️ Mustafa TAŞAL (kintaro)</sub>
 </p>
